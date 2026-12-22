@@ -45,3 +45,7 @@ The definitions were extracted from the validator engine used for the Lean Class
 ## Percolator oracle comparison
 
 [UpdateOracle](percolator/) pairs a Lean 4 equivalence proof with a two-program LiteSVM comparison. Reproduce the compute unit measurements for 571 cases, including those where funding exactly offsets a price change.
+
+## Lean SVM handlers
+
+[Compare a local update and a cross-program call](lean-svm/). Run the same named-account deposit example on two revisions and inspect which theorem types changed.

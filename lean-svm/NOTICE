@@ -1,0 +1,7 @@
+The named deposit example and field-fit proof in DepositPair.lean adapt
+LeanSVM/Verify/DslAccountsMacroTest.lean from aeyakovenko/lean-svm,
+revision 0f6f9dd417b0765fb1e43f6056ebaed7bc0a9c9f, under Apache-2.0.
+
+Solana Lean Classic changed the distinctness list, paired the CPI handler
+with a local event handler, and added the proposed-write equivalence and
+comparison fixtures. The original license is included in this directory.
