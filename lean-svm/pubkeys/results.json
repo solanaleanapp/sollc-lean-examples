@@ -1,0 +1,58 @@
+{
+  "repository": "https://github.com/aeyakovenko/lean-svm",
+  "baseline": "82b05a6123e7655fecdeae77a544747364f3cfad",
+  "candidate": "7c4348e1457959f0bbde98911b122f9b96c15d3c",
+  "candidateRepository": "https://github.com/solanaleanapp/lean-svm",
+  "module": "LeanSVM/Verify/DslPubkeyQuery.lean",
+  "sourceSha256": {
+    "baseline": "6f8f9b9f198104a4fac79398801bb14f03aa97dd333e5cf728b0673ef0fdb394",
+    "candidate": "ffeda5b21d6a29dc38898ca71d7610a6c85144cca3a49b51bc2971da781544df"
+  },
+  "lean": "4.36.0",
+  "platform": "macOS arm64",
+  "comparedDefinitions": 15,
+  "tools": {
+    "generate.py": "6246e27d8bd2eb25020dc5926d13aeb14179c3c23afda17fa6d6962452a4895a",
+    "Compare161.lean": "0b1c08a0b4f912778221b2b3bbf30e422cfb96d33d7155328e9476ca55719e3c",
+    "Emit161.lean": "015f9aac5b29c38433b9463eaa0ca18168d179af4fea32bef90c63cd583c8ae1",
+    "compare.py": "b546a52e4f599f1df91d60e86b874e25cbe0abd62f473268d6cf5895f30eee71"
+  },
+  "programs": [
+    {
+      "entry": "LeanSVM.Verify.DslPubkeyQueryTest.initAdminEntry",
+      "elfBytes": 1800,
+      "instructions": 183,
+      "stackBytes": 48,
+      "heapBytes": 0,
+      "cmpExit": 0,
+      "sha256": "0dd97f72f4798db5b9fde13f618b791b59c8e3994c9012e0afc8142ad5973028"
+    },
+    {
+      "entry": "LeanSVM.Verify.DslPubkeyQueryTest.updateCfgEntry",
+      "elfBytes": 1696,
+      "instructions": 170,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "cmpExit": 0,
+      "sha256": "9d2217d999efddbf4707cfc297f44fd02dc50df07ddba46a2cb0361585322463"
+    },
+    {
+      "entry": "Examples.DslCertGate.certGateIxSysvar",
+      "elfBytes": 2296,
+      "instructions": 245,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "cmpExit": 0,
+      "sha256": "0fdbdc28b4c04db666673ea109542ea100fba9a22ac8b5766da57e63f372903c"
+    },
+    {
+      "entry": "Examples.DslCertGate.dslCertGateEntrypoint",
+      "elfBytes": 11856,
+      "instructions": 1440,
+      "stackBytes": 392,
+      "heapBytes": 0,
+      "cmpExit": 0,
+      "sha256": "8a41525c4c16784031409c6bc2d482c31e9e6bdbb674c2e5c4cb7b98a2bd4d67"
+    }
+  ]
+}

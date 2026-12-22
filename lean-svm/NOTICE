@@ -5,3 +5,10 @@ revision 0f6f9dd417b0765fb1e43f6056ebaed7bc0a9c9f, under Apache-2.0.
 Solana Lean Classic changed the distinctness list, paired the CPI handler
 with a local event handler, and added the proposed-write equivalence and
 comparison fixtures. The original license is included in this directory.
+
+pubkeys/Emit161.lean adapts the strict compilation check from
+LeanSVM/Verify/DslPubkeyQueryTest.lean at lean-svm 82b05a6, under
+Apache-2.0. It emits four local ELF files for comparison. The generator
+extracts the user's copy of selected baseline declarations, changes the
+namespace and appends equivalence checks. No generated upstream source
+or executable files are included in this example.
