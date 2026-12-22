@@ -1,0 +1,110 @@
+{
+  "toolchain": "Lean 4.36.0",
+  "platform": "macOS arm64",
+  "baseline": "708eca6ee30aa72c0cf1cba40360d3e2231413c6",
+  "change": "f8b7e3cb4acd1b9afecbe270a4533504e139e8c7",
+  "changeParent": "d67a166a43375843f698553025f2b93217cd252b",
+  "sources": [
+    [
+      "LeanSVM/Verify/DslIxOpt.lean",
+      "dd856e0f463eafc3dbea97e1125b780605d6c7fb055a4cf5742128488aaac6a1",
+      "521b0bc131805218c5751b88484d4b80794c05063e1258078fe53a1dd73b70f1"
+    ],
+    [
+      "LeanSVM/Verify/DslIxSysvar.lean",
+      "708c50768eeba7b2328ceb2e6a9a67a3651196b5b2a0e35382c7816371424ede",
+      "4f1e1d2b8669f4968349690ef7fbd4d31238bc3ebdaef6d772756271eb35cd29"
+    ],
+    [
+      "LeanSVM/Verify/IxWindow.lean",
+      null,
+      "a537f59ae10d944da60f34fc0aa4001a2aa4697a814b8d32b19e55022290f1a8"
+    ]
+  ],
+  "harness": {
+    "Compat162.lean": "09a089c7db25f2d3e5ceea405d9b4eda3eb0c484ac479969b8ae5aa12b58c732",
+    "Emit162.lean": "4daec2a80bc9fe963b1b7f901d99090833702dc7281677e7f5c9da60a5e0c48d"
+  },
+  "programs": [
+    {
+      "entry": "ReaderChecks.read16",
+      "instructions": 47,
+      "sha256": "1ee2cb164bd179e6e3604d0de7f3ced03b22fab3eb9ed10f51a9a7dcea70fef0",
+      "elfBytes": 712,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "ReaderChecks.read32",
+      "instructions": 44,
+      "sha256": "1ef4fec7cb0ce599bd9ce2631f91c3190f1e7c394d49859055ddfa0ca00f1ed2",
+      "elfBytes": 688,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "ReaderChecks.read64",
+      "instructions": 48,
+      "sha256": "c40ab45824591a34e88bda641ceb61cef399d15e5f7758bf9743206a4bc8094d",
+      "elfBytes": 720,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "ReaderChecks.readKey",
+      "instructions": 55,
+      "sha256": "454b9add721e068313567d8d53f11a896663221b6c73d3796560cb96daa1d1d5",
+      "elfBytes": 776,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "ReaderChecks.query64",
+      "instructions": 48,
+      "sha256": "c40ab45824591a34e88bda641ceb61cef399d15e5f7758bf9743206a4bc8094d",
+      "elfBytes": 720,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "ReaderChecks.queryKey",
+      "instructions": 55,
+      "sha256": "454b9add721e068313567d8d53f11a896663221b6c73d3796560cb96daa1d1d5",
+      "elfBytes": 776,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "ReaderChecks.queryByte",
+      "instructions": 164,
+      "sha256": "10a16def3cbd42cc2901f1f59006ca675ac0ef73c268208526b1a77effa6dc6e",
+      "elfBytes": 1648,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "ReaderChecks.queryWord",
+      "instructions": 164,
+      "sha256": "213acd392f5eaebba08b246a28796f3087e340d6412a1db8c3e772048a304bde",
+      "elfBytes": 1648,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "Examples.DslCertGate.certGateIxSysvar",
+      "instructions": 245,
+      "sha256": "0fdbdc28b4c04db666673ea109542ea100fba9a22ac8b5766da57e63f372903c",
+      "elfBytes": 2296,
+      "stackBytes": 0,
+      "heapBytes": 0
+    },
+    {
+      "entry": "Examples.DslCertGate.dslCertGateEntrypoint",
+      "instructions": 1440,
+      "sha256": "8a41525c4c16784031409c6bc2d482c31e9e6bdbb674c2e5c4cb7b98a2bd4d67",
+      "elfBytes": 11856,
+      "stackBytes": 392,
+      "heapBytes": 0
+    }
+  ]
+}

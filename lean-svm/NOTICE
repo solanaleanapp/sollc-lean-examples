@@ -27,3 +27,11 @@ pattern from aeyakovenko/lean-svm at
 8f80711c023554af468b1df9f304cf8e9b8cb327 under Apache-2.0.
 Solana Lean Classic added the two operations, list proofs, tests,
 handwritten controls and VM comparison.
+
+ix-readers/Compat162.lean adapts the original field loaders from
+LeanSVM/Verify/DslIxOpt.lean and LeanSVM/Verify/DslIxSysvar.lean at
+aeyakovenko/lean-svm 708eca6ee30aa72c0cf1cba40360d3e2231413c6,
+under Apache-2.0. Solana Lean Classic restated their definitions and
+projections as comparison targets and added twelve equality checks.
+Emit162.lean uses the SDK's strict compiler with eight small callers
+and two existing programs from Examples/DslCertGate.lean.
