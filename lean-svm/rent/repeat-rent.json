@@ -1,0 +1,31 @@
+{
+  "endpoint": "https://api.mainnet-beta.solana.com",
+  "commitment": "finalized",
+  "address": "SysvarRent111111111111111111111111111111111",
+  "genesis": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+  "start": {
+    "slot": 484761415,
+    "owner": "Sysvar1111111111111111111111111111111111111",
+    "executable": false,
+    "data": [
+      "DwoAAAAAAAAAAAAAAADwPzI=",
+      "base64"
+    ]
+  },
+  "end": {
+    "slot": 484761416,
+    "owner": "Sysvar1111111111111111111111111111111111111",
+    "executable": false,
+    "data": [
+      "DwoAAAAAAAAAAAAAAADwPzI=",
+      "base64"
+    ]
+  },
+  "balances": {
+    "0": 329600,
+    "82": 540750,
+    "165": 754475,
+    "1024": 2966400
+  },
+  "checkedUTC": "2026-12-22T22:12:20.630Z"
+}
