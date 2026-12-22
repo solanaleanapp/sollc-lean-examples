@@ -55,3 +55,7 @@ The definitions were extracted from the validator engine used for the Lean Class
 ## Hybrid transaction verification
 
 [Verify both signatures on one finalized SOLLC payment](hybrid/README.md). The example contains a 215-byte transaction, a separate ML-DSA-44 proof, and a Lean 4 model of signer order. Run `node hybrid/verify.mjs` with a Node.js 24.6+ build that supports ML-DSA. This check works offline without a wallet or package install.
+
+## Token-2022 metadata
+
+[Check a metadata iterator against a Lean model](pinocchio/). Reproduce Pinocchio issue 486 across 289 inputs and compare the original reader with the proposed `.fuse()` change.
