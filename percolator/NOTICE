@@ -1,0 +1,10 @@
+The original oracleCompute and the old side-payment expressions in
+OracleDelta.lean were adapted from Percolator/Core/Impl/AdminOpsDsl.lean.
+The market offsets, Op 4 instruction encoding, slot helper and feature
+configuration in op4_compare.rs were adapted from svm-runner/src/main.rs.
+
+Source: https://github.com/aeyakovenko/percolator-lean/tree/873ca015954ed132a17692d6b263c928d115024d
+License: Apache License, Version 2.0 (see LICENSE).
+
+Solana Lean Classic added the equivalence proof, a differential execution
+harness, recorded measurements and a reference and results checker.

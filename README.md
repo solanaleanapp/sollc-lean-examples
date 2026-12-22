@@ -41,3 +41,7 @@ Try changing the final input of `validTick 12500 12500 1` to zero in the positiv
 `empty_entry_rejected` and `valid_tick_iff` are theorems about the extracted tick predicate for all 64-bit inputs. The other checks exercise specific values. The examples do not verify the full validator, the cryptographic hash sequence, native bindings, network finality or consensus safety.
 
 The definitions were extracted from the validator engine used for the Lean Classic build. See [NOTICE](NOTICE) for source provenance and changes. For a separate tool that reads finalized blocks from the public RPC, see [Mainnet Observer](https://github.com/solanaleanapp/sollc-mainnet-observer).
+
+## Percolator oracle comparison
+
+[UpdateOracle](percolator/) pairs a Lean 4 equivalence proof with a two-program LiteSVM comparison. Reproduce the compute unit measurements for 571 cases, including those where funding exactly offsets a price change.
