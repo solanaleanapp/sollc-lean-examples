@@ -12,3 +12,12 @@ Apache-2.0. It emits four local ELF files for comparison. The generator
 extracts the user's copy of selected baseline declarations, changes the
 namespace and appends equivalence checks. No generated upstream source
 or executable files are included in this example.
+
+portfolio/ uses the table and trailing readers from aeyakovenko/lean-svm
+at 8f80711c023554af468b1df9f304cf8e9b8cb327 and adapts the strict
+compilation test pattern from that SDK. The portfolio layout and
+predicates refer to the Percolator/Core code in aeyakovenko/percolator-lean
+at d0b39c8ac7a48785b199b035ffb547e222d28caa. Both projects use Apache-2.0.
+
+Solana Lean Classic wrote the list-based specifications, witnesses, test
+entrypoints, source index and reproduction notes for this example.

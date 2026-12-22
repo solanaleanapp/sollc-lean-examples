@@ -52,6 +52,8 @@ The definitions were extracted from the validator engine used for the Lean Class
 
 [Compare public key readers](lean-svm/pubkeys/). Ask Lean to check fifteen complete definitions against a pinned source revision. Compile four example programs and compare the resulting bytes offline.
 
+[Check eight portfolio legs and find a trailing account](lean-svm/portfolio/). Follow a single byte from the last leg into a Lean promise, inspect both success and failure witnesses, and replay two strictly compiled examples.
+
 ## Hybrid transaction verification
 
 [Verify both signatures on one finalized SOLLC payment](hybrid/README.md). The example contains a 215-byte transaction, a separate ML-DSA-44 proof, and a Lean 4 model of signer order. Run `node hybrid/verify.mjs` with a Node.js 24.6+ build that supports ML-DSA. This check works offline without a wallet or package install.

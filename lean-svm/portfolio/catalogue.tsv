@@ -1,0 +1,50 @@
+name	group	input	operation	detail
+zeroWordList	model	Word count	Generate	Build a list of writes for the DSL.
+checkLegsFlatQuery	model	Leg fields	All	Build a query from the last index down. The runtime loop walks forward.
+checkDistinctMarketIdDsl	layout	Staged pointers	All	Dereference each earlier market and compare its ID to the candidate.
+prepOffersLoopDsl	write	Trail and offers	Prepare	Stage market pointers and write the offer buffer.
+settleOffersLoopDsl	write	Staged offers	Settle	Build trade arguments and call tradeCore in sequence.
+sumOpenCachedIm	model	Decoded legs	Sum	Fold open legs using their cached initial margin as a natural number.
+sumOpenExpIm	model	Legs and chain	Sum	Compute the expected initial margin from the account for each open leg.
+zeroWordsLoop	write	Words	Clear	Write zero to successive words.
+findLegLoop	single	Leg array	First	Active leg with the requested market ID. Return MAX_LEGS on a miss.
+findEmptySlotLoop	single	Leg array	First	First inactive leg. Return MAX_LEGS on a miss.
+findMktInArrLoop	layout	Staged pointers	First	Dereference pointers before comparing account keys. Return zero on a miss.
+findMktInTrailLoop	single	Trail	First	Skip duplicate markers, compare keys on full records and return zero on a miss.
+checkAllLegsFreshLoop	joined	Legs and markets	All	Check refresh and optional lock conditions. With a context, verify the market from the staged array or trail.
+sumPortfolioMmLoop	single	Leg array	Sum	Add cached maintenance margin for active non-flat legs. Propagate checkedAdd64 failure.
+sumPortfolioEqLoop	joined	Legs and markets	Sum	Resolve the market when positive PnL needs funding. Accumulate equity with satAdd64.
+hasUnderMmLegLoop	joined	Legs and markets	Any	Once the accumulator is set, subsequent iterations skip valuation.
+sumFundedPnlLoop	joined	Legs and markets	Sum	Skip the excluded market ID. Resolve positive PnL and saturate the sum.
+checkAllLegsFlatLoop	single	Leg array	All	Each leg must be inactive AND flat. The first failure returns nonzeroState.
+checkDistinctMarketIdLoop	layout	Staged pointers	All	Compare IDs only on the prefix of markets already visited.
+prepMatcherOffersLoop	write	Trail and offers	Prepare	Validate markets, stage pointers and write matcher input records.
+settleMatcherOffersLoop	write	Staged offers	Settle	Read the fill and execute a trade for each applicable offer.
+isAllowedMarketNat	model	Market IDs	Any	Check membership in the decoded list.
+copyAllowedMarketsLoop	write	Market IDs	Copy	Check each ID and write it to the destination.
+checkMarketAllowedLoop	single	Market ID prefix	First	Succeed on a match. Exhaustion returns marketNotAllowed.
+scanBatchNotionals	layout	Instruction bytes	Sum	Read capped offers from the instruction and maintain separate buy and sell notionals.
+searchDiscount	model	Bit positions	Search	Arithmetic search, independent of any account list.
+quoteBatchOffersLoop	write	Batch offers	Quote	Write execution price and fill quantity for each offer.
+findPflLegIdxLoop	model	Portfolio bytes	First	Search active market IDs in pure byte data. Return MAX_LEGS on a miss.
+clearAllOrdersLoop	write	Order slots	Clear	Call clearOrderSlot on every slot.
+scanAndFillSlotLoop	write	Order slots	First	tryFillOrderSlot can change state before reporting a match.
+fillBatchOffersLoop	write	Offers and orders	Fill	Run a stateful slot scan for each offer in sequence.
+zeroList	model	Word count	Generate	Construct zeroing operations for a static layout.
+findPflLegSlotLoop	single	Leg array	First	Find an active leg by market ID. Return MAX_LEGS on a miss.
+findAmmMarketSlotLoop	single	Market ID prefix	First	Stop at count. The miss sentinel remains MAX_LEGS.
+sumCorrGroupMmSideLoop	joined	AMM and portfolio	Sum	Skip the current slot. Resolve group peers in the portfolio and check the sum for the requested side.
+checkNoDupMarketLoop	single	Market ID prefix	All	Only entries before idx must differ from the candidate ID.
+initAmmMarketsLoop	write	Config and trail	Initialize	Read descriptors and trailing accounts, then populate AMM slots.
+div128StepLoop	model	Bit positions	Divide	Arithmetic iteration, independent of any account list.
+pow10Loop	model	Exponent	Multiply	Compute a power of ten, independent of any account list.
+copyPvMarketsLoop	write	Market IDs	Copy	Check market IDs and copy them into vault storage.
+checkPvMarketAllowedLoop	single	Market ID prefix	First	Vault membership check. Exhaustion fails.
+checkSubsetMarketsLoop	joined	Two ID prefixes	All	Each candidate ID must occur in the vault allowlist.
+pvLegRawByMid	single	Leg array	First	Read rawBasis from the first active match. Return zero on a miss.
+checkAmmNoCustomFeedLoop	single	AMM slots	All	Check the feed type, confidence bound and age range on every configured slot.
+verifyLegMarketEntryKLoop	joined	Trail and leg	First	Reject duplicate markers as visited. Validate the first key match and fail if missing or invalid.
+scanPvPflPosPnlLoop	joined	Legs and trail	Sum	Check the leg and its market before adding positive PnL with checked arithmetic.
+pvSkipAccounts	layout	Trail	Skip	Advance the cursor by a count without evaluating a predicate.
+pvDepositPairsLoop	layout	Two trails	Zip	Walk market and feed cursors in lockstep. Validate each aligned pair.
+appendTrailReadonlyLoop	write	Trail	Append	Write CPI metas and account info records for each trailing account.
