@@ -1,0 +1,10 @@
+case,exactEntry,handExact,thresholdEntry,handThreshold
+zero,45,100,51,105
+equal,45,100,51,105
+above,45,100,51,105
+below,45,100,51,105
+limit,45,100,51,105
+early,26,49,52,105
+last,44,97,53,105
+repeat,26,49,59,105
+short,22,22,22,22

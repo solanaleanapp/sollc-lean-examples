@@ -21,3 +21,9 @@ at d0b39c8ac7a48785b199b035ffb547e222d28caa. Both projects use Apache-2.0.
 
 Solana Lean Classic wrote the list-based specifications, witnesses, test
 entrypoints, source index and reproduction notes for this example.
+
+sums/ uses the SlotTable API, portfolio fixture and strict compilation
+pattern from aeyakovenko/lean-svm at
+8f80711c023554af468b1df9f304cf8e9b8cb327 under Apache-2.0.
+Solana Lean Classic added the two operations, list proofs, tests,
+handwritten controls and VM comparison.

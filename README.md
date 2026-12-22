@@ -54,6 +54,8 @@ The definitions were extracted from the validator engine used for the Lean Class
 
 [Check eight portfolio legs and find a trailing account](lean-svm/portfolio/). Follow a single byte from the last leg into a Lean promise, inspect both success and failure witnesses, and replay two strictly compiled examples.
 
+[Compare checked sums and threshold queries](lean-svm/sums/). Run four sBPF programs over nine inputs and see why an overflowing total can still answer a threshold question exactly.
+
 ## Hybrid transaction verification
 
 [Verify both signatures on one finalized SOLLC payment](hybrid/README.md). The example contains a 215-byte transaction, a separate ML-DSA-44 proof, and a Lean 4 model of signer order. Run `node hybrid/verify.mjs` with a Node.js 24.6+ build that supports ML-DSA. This check works offline without a wallet or package install.
