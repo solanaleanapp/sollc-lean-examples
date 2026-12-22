@@ -1,0 +1,28 @@
+{
+  "873ca01": {
+    "revision": "873ca015954ed132a17692d6b263c928d115024d",
+    "baseline": {
+      "bytes": 131864,
+      "sha256": "ed537428e1941780782db85deaff4cf431f3d3d82762f61eab4238d6bd40b2f2"
+    },
+    "proposal": {
+      "bytes": 131160,
+      "sha256": "36e92075f0fcb619e9397b201c0516915b1c00537537fc2878588e52471714ad"
+    },
+    "measurements": "measurements.csv",
+    "csv_sha256": "dd4a671700b469cca3dbc787e1c28fdf4d39e59dd7d66cfe31f003f10349c9e1"
+  },
+  "8e4303c": {
+    "revision": "8e4303c5eca2b0fbf13f2b8327c49e536a0aebc6",
+    "baseline": {
+      "bytes": 133304,
+      "sha256": "836a06295b7e594bc42a698042225678756dc589ea35fac0eedfe640f551f4b4"
+    },
+    "proposal": {
+      "bytes": 132600,
+      "sha256": "76eb28346d78e65464a94782c32d25b8f96b84de2bf55511e3277ea10c6e9bf5"
+    },
+    "measurements": "measurements.csv",
+    "csv_sha256": "dd4a671700b469cca3dbc787e1c28fdf4d39e59dd7d66cfe31f003f10349c9e1"
+  }
+}

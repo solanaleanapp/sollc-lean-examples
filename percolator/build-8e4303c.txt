@@ -1,0 +1,86 @@
+Percolator UpdateOracle on 8e4303c · build excerpts · 2026-12-22 UTC
+
+Upstream 8e4303c5eca2b0fbf13f2b8327c49e536a0aebc6
+lean-svm 4b6b636d2313ca4b5a8432bec319019706cd9f06
+Selected patch from 394035f1d09783a1ffe709305a1d143524524118
+Three selected files as listed in REPLAY.md. The original TypedCertifiedCore
+metadata is unchanged and describes the baseline only.
+
+c6f95e2e925b61b7f621a59ece3865349187e40fbd685cf57a25a841231496e6  OracleDelta.lean
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+✔ [513/514] Built Percolator.Core.Proofs.AdminAndOracle (120s)
+Build completed successfully (514 jobs).
+'Op4Comparison.tail_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Op4Comparison.updateOracle_compute_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[lean-svm] Compiled Percolator.Core.entrypoint (sBPF v3)
+  instructions : 16621 (helpers: 91)
+  .text size   : 132968 bytes
+  .rodata size : 0 bytes
+  stack frame  : 808 bytes (spills: 658)
+  heap alloc   : 0 bytes (zero-allocation)
+  ELF .so size : 133304 bytes
+  ELF verify   : PASSED (sBPF v3 headers, load segments, and .text roundtrip)
+  translation  : CERTIFIED (validateLowerProgramABICursorScratch = true)
+  lower cert   : CERTIFIED (certifyLoweredProg = true)
+  opt cert     : CERTIFIED (validateOptProgram = true, 383 verified pass steps)
+  refinement   : CERTIFIED (validateProgramRefinement = true, shipped ELF = certified pre-peephole ELF = 133304 B, 0 unverified peephole rewrites)
+  read-bounds  : NOT CERTIFIED (checkDataLenBounds found no certificate)
+  output       : ../base-8e4303c.so
+
+[lean-svm] Compiled Percolator.Core.entrypoint (sBPF v3)
+  instructions : 16533 (helpers: 91)
+  .text size   : 132264 bytes
+  .rodata size : 0 bytes
+  stack frame  : 808 bytes (spills: 656)
+  heap alloc   : 0 bytes (zero-allocation)
+  ELF .so size : 132600 bytes
+  ELF verify   : PASSED (sBPF v3 headers, load segments, and .text roundtrip)
+  translation  : CERTIFIED (validateLowerProgramABICursorScratch = true)
+  lower cert   : CERTIFIED (certifyLoweredProg = true)
+  opt cert     : CERTIFIED (validateOptProgram = true, 381 verified pass steps)
+  refinement   : CERTIFIED (validateProgramRefinement = true, shipped ELF = certified pre-peephole ELF = 132600 B, 0 unverified peephole rewrites)
+  read-bounds  : NOT CERTIFIED (checkDataLenBounds found no certificate)
+  output       : ../proposal-8e4303c.so
+
+76eb28346d78e65464a94782c32d25b8f96b84de2bf55511e3277ea10c6e9bf5  proposal-8e4303c.so
+836a06295b7e594bc42a698042225678756dc589ea35fac0eedfe640f551f4b4  base-8e4303c.so
+
+LiteSVM 0.18.2 · release profile · local execution excerpts
+
+fresh.csv 15398 dd4a671700b469cca3dbc787e1c28fdf4d39e59dd7d66cfe31f003f10349c9e1
+repeat.csv 15398 dd4a671700b469cca3dbc787e1c28fdf4d39e59dd7d66cfe31f003f10349c9e1
+../examples/percolator/measurements.csv 15398 dd4a671700b469cca3dbc787e1c28fdf4d39e59dd7d66cfe31f003f10349c9e1
+Repeat: identical, all rows and raw bytes
+group,count,base_cu,proposal_cu,saved_cu,saved_pct,min_saved,max_saved,less,equal,more
+accepted zero,42,26222,24288,1934,7.375,44,47,42,0,0
+accepted nonzero,521,378846,361007,17839,4.709,23,48,521,0,0
+rejected,8,3958,3818,140,3.537,16,20,8,0,0
+total,571,409026,389113,19913,4.868,16,48,571,0,0
+
+Reference comparison: rows old 571 fresh 571 different rows 0 same bytes True
+
+Focused regression, first baseline then proposal
+
+test boring_tests::tests::update_oracle_zero_net_delta_and_neighbors ... Op 4 mark=100001234 sign=0 funding=1234 cu=630
+Op 4 mark=100000000 sign=1 funding=1234 cu=633
+Op 4 mark=100001234 sign=0 funding=1233 cu=748
+Op 4 mark=100000000 sign=1 funding=1233 cu=765
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 108 filtered out; finished in 0.01s
+test boring_tests::tests::update_oracle_zero_net_delta_and_neighbors ... Op 4 mark=100001234 sign=0 funding=1234 cu=583
+Op 4 mark=100000000 sign=1 funding=1234 cu=587
+Op 4 mark=100001234 sign=0 funding=1233 cu=714
+Op 4 mark=100000000 sign=1 funding=1233 cu=722
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 108 filtered out; finished in 0.00s
+
+Order controls, A = baseline and B = proposal
+
+AA rows 571 identity_mismatch 0 cu_mismatch 0 mismatch_rows 0 cu_0 409026 cu_1 409026 cu_0_minus_cu_1_min_max 0 0 SHA256 de677221afdfaaaac2852bca03ac819420bf9912ccb52d388109a23c4fa7f35a
+BB rows 571 identity_mismatch 0 cu_mismatch 0 mismatch_rows 0 cu_0 389113 cu_1 389113 cu_0_minus_cu_1_min_max 0 0 SHA256 be06abd164ac9bdfb310141236f571a50791350730c4e1d8bf9cf55b4f6823ea
+BA rows 571 identity_mismatch 0 cu_mismatch 0 mismatch_rows 0 cu_0 389113 cu_1 409026 cu_0_minus_cu_1_min_max -48 -16 SHA256 ac6b2ae513bf79ebf66787889453d0a0d31564aae577ec5a09e199fec7071923
+
+Cargo reported two unused keeper_tok bindings in the upstream test suite.
+The macOS host tool rust-objcopy could not strip debug info because it could
+not load libLLVM.dylib. The host runner completed successfully. The input
+sBPF program bytes were checked against the SHA-256 values above.
+Only the named Rust regression was selected for this revision.

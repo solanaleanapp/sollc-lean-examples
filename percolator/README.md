@@ -2,6 +2,8 @@
 
 This directory contains the Lean proof and the local measurements for our [Op 4 proposal](https://github.com/solanaleanapp/percolator-lean/commit/394035f1d09783a1ffe709305a1d143524524118) in response to [percolator-lean #328](https://github.com/aeyakovenko/percolator-lean/issues/328). The comparison uses [Percolator 873ca01](https://github.com/aeyakovenko/percolator-lean/commit/873ca015954ed132a17692d6b263c928d115024d), Lean 4.36.0 and [lean-svm 4b6b636](https://github.com/aeyakovenko/lean-svm/commit/4b6b636d2313ca4b5a8432bec319019706cd9f06).
 
+[Replay on 8e4303c](REPLAY.md) repeats the comparison six commits later. It includes new program hashes, same-program controls and a reversed-order run. Both revisions produced identical measurement files.
+
 ## What changes
 
 A mark-price move and funding payment can cancel exactly. In that case the old code computed zero gains and losses and then checked two additions or subtractions of zero. The proposed branch returns the existing long and short accumulators together. It still lets the mark, oracle slot and premium update. For a nonzero net step the direction is selected once for both results.
