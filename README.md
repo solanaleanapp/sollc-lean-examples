@@ -1,0 +1,43 @@
+# Solana Lean Classic validator examples
+
+Run three small pieces of the Lean 4 validator logic locally. The examples cover the Proof of History work budget, tick validation during replay and the boundary of a vote lockout. The file uses Lean's standard environment and runs offline after you install the toolchain.
+
+## Try it
+
+Install [Lean with elan](https://lean-lang.org/install/). From this repository, run the following commands.
+
+```sh
+lean --version
+lean Examples.lean
+lean --run Examples.lean
+```
+
+The `lean-toolchain` file pins Lean 4.36.0. The second command checks two theorems and fourteen executable examples. The last command prints the following output.
+
+```text
+Slot budget (hashes)    800000
+Final hash remaining    1
+Complete tick accepted  true
+Empty tick accepted     false
+Locked at slot 104      true
+Locked at slot 105      false
+```
+
+## Read the rules
+
+| Definition | Where it applies | Example |
+| --- | --- | --- |
+| `hashesLeft` | Remaining work in the current slot | At the beginning of a slot, 64 ticks times 12,500 hashes gives a budget of 800,000. The last hash of the last tick leaves one operation to perform. |
+| `validTick` | The entry that closes a tick during replay | A cumulative count of 12,500 is accepted only if the closing entry has a nonzero length. |
+| `locked` | Whether a vote still covers a candidate slot | Two confirmations extend the vote at slot 100 through slot 104. It expires at slot 105. |
+| `bump` | Updating a vote's confirmation count | At index 1 with two confirmations, a depth of 3 leaves the count unchanged. A depth of 4 increases it to 3. |
+
+These are unsigned 64-bit operations. `hashesLeft` expects a nonzero power-of-two tick count, a valid remaining budget and a slot budget that fits in a word. The vote helper `satAdd` caps an overflowing sum at the largest word.
+
+Try changing the final input of `validTick 12500 12500 1` to zero in the positive `#guard` example. Lean will report that the check failed. Restore the input before running the rest of the examples.
+
+## What is proved
+
+`empty_entry_rejected` and `valid_tick_iff` are theorems about the extracted tick predicate for all 64-bit inputs. The other checks exercise specific values. The examples do not verify the full validator, the cryptographic hash sequence, native bindings, network finality or consensus safety.
+
+The definitions were extracted from the validator engine used for the Lean Classic build. See [NOTICE](NOTICE) for source provenance and changes. For a separate tool that reads finalized blocks from the public RPC, see [Mainnet Observer](https://github.com/solanaleanapp/sollc-mainnet-observer).

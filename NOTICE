@@ -1,0 +1,20 @@
+Solana Lean Classic validator examples
+
+The validator's Proof of History and vote semantics are adapted from Agave
+v4.4.2, developed by Agave contributors.
+
+Upstream source
+https://github.com/anza-xyz/agave/tree/v4.4.2
+
+Agave is distributed under the Apache License, Version 2.0. A verbatim copy
+of its license is included as Agave-LICENSE.txt.
+
+The Solana Lean Classic implementation translates selected rules into Lean 4.
+The source file used for the validator build was Engine.lean with SHA-256
+fcfa60dddedbddc91552f239be7b15390d65c909521416581d1a7cbd64798e0f.
+
+Examples.lean extracts the Word, maxWord, history, satAdd, hashesLeft,
+validTick, locked and bump declarations. This standalone version omits
+the native export attributes on hashesLeft and validTick, foreign function
+bindings and unrelated engine operations. It adds explanatory comments,
+theorems, executable checks and an entry point for local use.
