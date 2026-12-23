@@ -43,3 +43,9 @@ Apache-2.0. Solana Lean Classic adapted the namespace and type names,
 added equivalence proofs and rejection tests, and wrote Emit163.lean to
 exercise the strict compiler on eleven small programs and the existing
 Examples.DslCertGate.dslCertGateEntrypoint.
+
+conditional-transfers/Compat205.lean restates the previous conditional
+transfer definitions in LeanSVM/Verify/DslCpiMintBurn.lean from
+aeyakovenko/lean-svm 9648c750ae8007cfc23e5b0ef298027a1334fff7
+under Apache-2.0. Solana Lean Classic added equivalence and safety
+proofs, a checker regression test, and six comparison callers.

@@ -62,6 +62,8 @@ The definitions were extracted from the validator engine used for the Lean Class
 
 [Generate flat account readers](lean-svm/flat-arity/). Reproduce 18 Lean proofs and compare twelve compiled ELF files byte for byte.
 
+[Check conditional transfers](lean-svm/conditional-transfers/). Replay eleven equivalence and safety proofs and compare the static instruction counts for six compiled SPL Token and Token-2022 callers.
+
 ## Hybrid transaction verification
 
 [Verify both signatures on one finalized SOLLC payment](hybrid/README.md). The example contains a 215-byte transaction, a separate ML-DSA-44 proof, and a Lean 4 model of signer order. Run `node hybrid/verify.mjs` with a Node.js 24.6+ build that supports ML-DSA. This check works offline without a wallet or package install.
