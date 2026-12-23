@@ -35,3 +35,11 @@ under Apache-2.0. Solana Lean Classic restated their definitions and
 projections as comparison targets and added twelve equality checks.
 Emit162.lean uses the SDK's strict compiler with eight small callers
 and two existing programs from Examples/DslCertGate.lean.
+
+flat-arity/Compat163B.lean includes the original slot and unpack
+definitions from LeanSVM/Verify/DslEvent.lean and DslSpecN.lean at
+aeyakovenko/lean-svm 85af7334e62507e7d179b66b8715b0cbefe66bce, under
+Apache-2.0. Solana Lean Classic adapted the namespace and type names,
+added equivalence proofs and rejection tests, and wrote Emit163.lean to
+exercise the strict compiler on eleven small programs and the existing
+Examples.DslCertGate.dslCertGateEntrypoint.

@@ -1,0 +1,126 @@
+{
+  "toolchain": "Lean 4.36.0",
+  "platform": "macOS arm64",
+  "baseline": "85af7334e62507e7d179b66b8715b0cbefe66bce",
+  "change": "33a018e2026d705561d312fc2bfb92902044a20a",
+  "changeParent": "0299a2d76f47bdb2e548e4b0c320f0c545119a63",
+  "sources": [
+    [
+      "LeanSVM/Verify/DslEvent.lean",
+      "34b3f18fcd68ac9d74f291e5eaee29a6948c63d3c66eb760fc6906ccf86d7645",
+      "257d2e31d79a5f679e5fe4345dbcf80c9bff0104db33ba453c65f535fbd412e7"
+    ],
+    [
+      "LeanSVM/Verify/DslFlatArity.lean",
+      null,
+      "4dcb269e25af72f255cbe0861135ad2e367b5b43aae11f0797967fded7396a9e"
+    ],
+    [
+      "LeanSVM/Verify/DslSpecN.lean",
+      "da7a565200915b4275a493eadad7a94246e834eff02fc52c6d0498da365bf4b4",
+      "f694097331c8684ebc042d9560296723133fe7aacd22084f9dd4f53d72c73611"
+    ]
+  ],
+  "harness": {
+    "Compat163B.lean": "4f38a6d302940baaa869b427e429d90b2846d73619193583554932f9e62b1ad5",
+    "Emit163.lean": "71093034df4bfd577f625d978bf730c45038d65a574bc06edc62ad751557f4d0"
+  },
+  "programs": [
+    {
+      "entry": "FlatDispatchTests.slot2at0",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "0b783eff4e83aec929f449cd02d9936dc5b41bcd41f01e0969802ba1586d0268"
+    },
+    {
+      "entry": "FlatDispatchTests.slot2at1",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "3641659256fc97379f6e34f618d9062343a302ff15626395e9bbf8a56d634061"
+    },
+    {
+      "entry": "FlatDispatchTests.slot3at0",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "0b783eff4e83aec929f449cd02d9936dc5b41bcd41f01e0969802ba1586d0268"
+    },
+    {
+      "entry": "FlatDispatchTests.slot3at2",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "f446529d7cd724ae79ed51f6d857ef38c7f56b80c2a6585a9b429ee1f72382ba"
+    },
+    {
+      "entry": "FlatDispatchTests.slot4at0",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "0b783eff4e83aec929f449cd02d9936dc5b41bcd41f01e0969802ba1586d0268"
+    },
+    {
+      "entry": "FlatDispatchTests.slot4at3",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "f40f6cdb3aa8fe11f54775ccb52dd834b7395bc0d49a8a7d4fe38d8cf519ee0e"
+    },
+    {
+      "entry": "FlatDispatchTests.slot5at0",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "0b783eff4e83aec929f449cd02d9936dc5b41bcd41f01e0969802ba1586d0268"
+    },
+    {
+      "entry": "FlatDispatchTests.slot5at4",
+      "instructions": 7,
+      "elfBytes": 392,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "6efec709063eae0c55850c60c8d63da357d4a36b53ffa34b7feea06feebea901"
+    },
+    {
+      "entry": "FlatDispatchTests.flat6",
+      "instructions": 93,
+      "elfBytes": 1080,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "93eac7df5ad2dc9bfe4ffaa7fabaa0306985ab822f270abb965b74ce2aefff38"
+    },
+    {
+      "entry": "FlatDispatchTests.flat7",
+      "instructions": 100,
+      "elfBytes": 1136,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "b564b837579216bc7f016b4d715c3330782081b3466d66aa8ade11ecbb945193"
+    },
+    {
+      "entry": "FlatDispatchTests.flat8",
+      "instructions": 107,
+      "elfBytes": 1192,
+      "stackBytes": 0,
+      "heapBytes": 0,
+      "sha256": "5b3ee9b855b55d33cadf1959c8b8a9068a4e846100d908e9bc953e62ff3288a5"
+    },
+    {
+      "entry": "Examples.DslCertGate.dslCertGateEntrypoint",
+      "instructions": 1546,
+      "elfBytes": 12704,
+      "stackBytes": 392,
+      "heapBytes": 0,
+      "sha256": "0123bd2728f49b921d82976880d24a939915aa02c78b84745074d541dfa10be8"
+    }
+  ]
+}

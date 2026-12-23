@@ -60,6 +60,8 @@ The definitions were extracted from the validator engine used for the Lean Class
 
 [Compare ten compiled instruction readers and callers](lean-svm/ix-readers/). Reproduce twelve Lean equalities and see why an inlining change mattered for three generated programs.
 
+[Generate flat account readers](lean-svm/flat-arity/). Reproduce 18 Lean proofs and compare twelve compiled ELF files byte for byte.
+
 ## Hybrid transaction verification
 
 [Verify both signatures on one finalized SOLLC payment](hybrid/README.md). The example contains a 215-byte transaction, a separate ML-DSA-44 proof, and a Lean 4 model of signer order. Run `node hybrid/verify.mjs` with a Node.js 24.6+ build that supports ML-DSA. This check works offline without a wallet or package install.
